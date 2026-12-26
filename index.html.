@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>N0 WAY OUT</title>
+
+<style>
+body {
+  background: black;
+  color: white;
+  font-family: monospace;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+input, button {
+  background: black;
+  color: white;
+  border: 1px solid white;
+  padding: 10px;
+  font-family: monospace;
+}
+</style>
+</head>
+
+<body>
+<h1>N0 WAY OUT</h1>
+<h2>Midnight Riddle</h2>
+
+<p>
+(x^2 - 16)/(x^2 - 5x + 4)
+- (2x + 8)/(x^2 - 1)
+= (x^2 + 3x - 4)/(x^2 - 3x - 4)
+</p>
+
+<label for="answer">Answer:</label>
+<input type="text" id="answer">
+<button onclick="check()">Submit</button>
+
+<p id="result"></p>
+
+<script>
+function check() {
+  const answer = document.getElementById("answer").value.trim();
+  const result = document.getElementById("result");
+
+  if (answer === "-4") {
+    result.textContent = "Lake Rosokhan";
+    result.style.color = "white";
+  } else {
+    result.textContent = "ACCESS DENIED";
+    result.style.color = "red";
+  }
+}
+</script>
+</body>
+</html>
